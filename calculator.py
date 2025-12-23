@@ -1,6 +1,6 @@
 # Simple Calculator Program
 
-print("🧮 Simple Calculator 🧮")
+print(" Simple Calculator ")
 print("------------------------")
 
 num1 = float(input("Enter first number: "))
